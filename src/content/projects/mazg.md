@@ -5,9 +5,7 @@ order: 2
 thumbnail: /images/mazg.png
 intro: Mazg is a prototype that mixes books, design and bread.
 screens:
-  - /images/specimen.png
   - /images/mazg-screen-1.png
-  - /images/colors.png
 ---
 The idea of Mazg came to me while reading *Sourdough* by Robin Sloan. The book follows Lois, a woman unhappy with her career in tech, who receives a magical sourdough from two brothers running a small restaurant. The bread loves deeply melancholic Slavic music, needs it to grow, and even sings. Lois starts baking, sharing her bread with coworkers and eventually selling it as demand grows.
 
